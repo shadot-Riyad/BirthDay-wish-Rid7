@@ -1,6 +1,6 @@
 <h1 align="center">🎉 Birthday Wish Page</h1>
 
-<p align="center"><i>An animated birthday page, made to wish someone you love a very happy birthday.</i></p>
+<p align="center"><i>A warm animated birthday page, made to celebrate someone you love and make their day a very happy one.</i></p>
 
 <p align="center"><a href="https://shadot-riyad.github.io/BirthDay-wish-Rid7/"><b>🔗 Open the live site</b></a></p>
 
